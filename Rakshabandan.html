@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RakshaBandhan</title>
+    <style>
+        body {
+            background: url('back.webp') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            color: white;
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 20%;
+        }
+
+        form {
+            background: rgba(17, 18, 16, 0.5);
+            font-size: large;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+            border: none;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #cb0e0e;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #cb086a;
+        }
+    </style>
+</head>
+
+<body>
+    <form onsubmit="saveName(event)">
+        <label for="name">Enter your Name </label><br><br>
+        <input type="text" id="name" placeholder="Name" required><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        function saveName(event) {
+            event.preventDefault();
+            let name = document.getElementById("name").value.trim();
+            localStorage.setItem("userName", name);
+            window.location.href = "rakhi.html";
+        }
+    </script>
+</body>
+
+</html>

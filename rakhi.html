@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RakshaBandhan</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #fff8e7;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #b30059;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 80%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <h2 id="greeting"></h2>
+
+    <img src="rakhi1.avif" alt="Raksha Bandhan">
+
+    <!-- Hidden background music -->
+    <audio autoplay loop hidden>
+        <source src="Tenu Sang Rakhna Jigra 128 Kbps.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        let name = localStorage.getItem("userName");
+        if (name) {
+            name = name.trim();
+            document.getElementById("greeting").textContent = `Happy Raksha Bandhan ${name}! 🎉`;
+        } else {
+            document.getElementById("greeting").textContent = "Happy Raksha Bandhan! 🎉";
+        }
+    </script>
+</body>
+
+</html>
